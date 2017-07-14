@@ -8,7 +8,7 @@
 3. Click the __Generate New Token__ Button.   
 ![screen shot 2017-07-14 at 12 47 41 pm](https://user-images.githubusercontent.com/11993240/28221943-5731c8b0-6893-11e7-84dd-dd4dbbfea99e.png)   
 
-4. Enter a descriptive name for your token like _Git-Good read:user_.   
+4. Enter a descriptive name for your token like `Git-Good read:user`.   
 ![screen shot 2017-07-14 at 12 52 09 pm](https://user-images.githubusercontent.com/11993240/28221945-573cef7e-6893-11e7-9bc6-a02b75343b08.png)   
 
 5. select the __read:user__ checkbox.   
