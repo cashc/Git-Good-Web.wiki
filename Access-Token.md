@@ -18,7 +18,7 @@
 <img width="223" alt="screen shot 2017-07-14 at 12 55 29 pm" src="https://user-images.githubusercontent.com/11993240/28222037-bda866c6-6893-11e7-883a-dbbf51939e19.png">   
 
 7. Copy the Personal Access Token you just created and save it in a safe location.   
-<img width="608" alt="screen shot 2017-07-14 at 1 09 39 pm" src="https://user-images.githubusercontent.com/11993240/28222493-b82cf994-6895-11e7-9210-ff0d66ea0683.png">
+![screen shot 2017-07-14 at 12 56 37 pm](https://user-images.githubusercontent.com/11993240/28222570-0e5f3f8e-6896-11e7-9635-56f326b014fc.png)
 
 8. Paste the Access Token into the Git-Good app and you're good to go!   
 ![screen shot 2017-07-14 at 12 58 51 pm](https://user-images.githubusercontent.com/11993240/28222413-65331fc0-6895-11e7-821b-7e1ce0a5e372.png)
