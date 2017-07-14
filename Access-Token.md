@@ -11,9 +11,8 @@
 5. select the __read:user__ checkbox.   
 <img width="481" alt="screen shot 2017-07-14 at 12 52 26 pm" src="https://user-images.githubusercontent.com/11993240/28221946-573fb45c-6893-11e7-9c9e-1310b77a49b0.png">
 6. Generate the token!
-<img width="223" alt="screen shot 2017-07-14 at 12 55 29 pm" src="https://user-images.githubusercontent.com/11993240/28222037-bda866c6-6893-11e7-883a-dbbf51939e19.png">
+<img width="223" alt="screen shot 2017-07-14 at 12 55 29 pm" src="https://user-images.githubusercontent.com/11993240/28222037-bda866c6-6893-11e7-883a-dbbf51939e19.png">   
 7. Copy the Personal Access Token you just created and save it in a safe location.
-![screen shot 2017-07-14 at 12 56 37 pm](https://user-images.githubusercontent.com/11993240/28222079-e74a9526-6893-11e7-9bdd-ddab8e5bc1f5.png)
-8. Paste the Access Token into the Git-Good app and you're good to go!
-![screen shot 2017-07-14 at 12 58 51 pm](https://user-images.githubusercontent.com/11993240/28222153-340a2926-6894-11e7-9725-5225362ad3ec.png)
-
+![screen shot 2017-07-14 at 12 56 37 pm](https://user-images.githubusercontent.com/11993240/28222079-e74a9526-6893-11e7-9bdd-ddab8e5bc1f5.png)   
+8. Paste the Access Token into the Git-Good app and you're good to go!   
+![screen shot 2017-07-14 at 12 58 51 pm](https://user-images.githubusercontent.com/11993240/28222153-340a2926-6894-11e7-9725-5225362ad3ec.png)   
